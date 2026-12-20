@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 192" role="img" aria-labelledby="title">
+<title id="title">Silvio Torre — PROFILE</title>
+<style>svg{color:#181818} @media(prefers-color-scheme:dark){svg{color:#f0f3f6}}</style>
+<g fill="currentColor" font-family="Helvetica,Arial,sans-serif">
+<path d="M0 0h960v6H0zM0 128h960v2H0zM0 190h960v2H0z"/>
+<text x="0" y="99" font-size="76" font-weight="700" letter-spacing="-3">Silvio Torre</text>
+<text x="958" y="32" text-anchor="end" font-family="monospace" font-size="16">PROFILE</text>
+<text x="958" y="105" text-anchor="end" font-size="72" font-weight="700">01</text>
+<text x="0" y="172" font-weight="600" font-size="30">Architecture, Engineering &amp; Applied Research</text>
+</g></svg>
