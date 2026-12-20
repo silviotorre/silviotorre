@@ -38,6 +38,10 @@ Full credential history: [LinkedIn](https://www.linkedin.com/in/silviotorre/deta
 - [CloudCity](https://github.com/silviotorre/cloudcity) — interoperability concept and demonstrator for smart-city and public-service scenarios.
 - [biblio2word](https://github.com/silviotorre/biblio2word) — browser-based bibliography conversion to Microsoft Word bibliography sources.
 
+## Architecture notes
+
+- [Agent Harness Engineering](portfolio/agent-harness-engineering.md) (Italian) — a portfolio note on scheduling, access control, and human decisions in recurring agent workflows.
+
 ## Standards & professional communities
 
 - **Java Community Process (JCP)** member — membership renewed in August 2026
