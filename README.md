@@ -1,52 +1,46 @@
-# Silvio Torre
+# ![Silvio Torre — Architecture, Engineering & Applied Research](assets/index.svg)
 
-**Cloud, Platform & Cybersecurity Architect | Enterprise Innovation | AI-enabled Systems | Technical Leadership**
+[02 Publications](#02-publications) · [03 Architecture](#03-architecture) · [04 Research](#04-research-and-innovation) · [05 Engineering](#05-engineering) · [06 Education](#06-education) · [07 Standards](#07-standards-and-qualifications) · [08 References](#08-references)
 
-I design and evolve cloud-native platforms, enterprise integration architectures, and delivery systems with a focus on security, interoperability, operability, and sustainable engineering practices.
+Enterprise integration · Cloud platforms · Interoperability · Technology governance
 
-My recent work spans **platform engineering**, **Cloud/DevOps architecture**, **enterprise integration**, **cybersecurity**, and **R&D for AI-enabled and geospatial systems** across enterprise, innovation, and public-interest contexts.
+## 02 Publications
 
-## Current focus
+[**Miniguide**](https://github.com/silviotorre/miniguide) collects field notes for engineers and architects responsible for operating distributed systems.
 
-- Cloud and platform architecture
-- Secure software delivery and DevSecOps
-- Event-driven and interoperable systems
-- Observability and operational architecture
-- AI-enabled systems and agentic infrastructure
-- Architecture governance, trade-offs, and technical leadership
+- [Cloud-native observability](https://github.com/silviotorre/miniguide/blob/main/cloud-native-observability-field-notes.md) — correlating metrics, logs and traces across services.
+- [Agent harness engineering](https://github.com/silviotorre/miniguide/blob/main/agent-harness-engineering-field-notes.md) — runtime boundaries, recovery and operating costs.
 
-## Selected credentials
+## 03 Architecture
 
-- Microsoft Certified: **Cybersecurity Architect Expert** — SC-100
-- Microsoft Certified: **Azure Solutions Architect Expert** — AZ-305
-- Microsoft Certified: **DevOps Engineer Expert** — AZ-400
-- Microsoft Certified: **Azure AI Engineer Associate** — AI-102
-- Microsoft Certified: **AI Transformation Leader**
-- Microsoft Certified: **Azure Administrator Associate** — AZ-104
-- Microsoft Certified: **Identity and Access Administrator Associate** — SC-300
-- **ISO/IEC 27001 InfoSec Associate**
-- Scrum and Product Ownership credentials
-- TryHackMe — [profile](https://tryhackme.com/p/silvio.t)
+**Walgreens Boots Alliance** · Enterprise integration and release governance across cloud and on-premises services.
 
-Full credential history: [LinkedIn](https://www.linkedin.com/in/silviotorre/details/certifications/)
+[**Architecture Casebook**](https://github.com/silviotorre/architecture-casebook) · Independent design studies with alternatives, decision records and verification criteria.
 
-## Selected public repos
+[AC-001 — Designing bounded autonomy for recurring AI agents](https://github.com/silviotorre/architecture-casebook/blob/main/AC-001.md) examines a request that completes after access has been revoked. A synthetic Python model tests the proposed rules for release, replay and resource limits.
 
-- [Azure Code Anonymizer](https://github.com/silviotorre/azure-code-anonymizer) — client-side sanitization for Azure/DevOps code snippets before external sharing.
-- [Prompt4Work Sanitizer](https://github.com/silviotorre/simple-prompt4work-sanitizer) — configurable browser-side prompt sanitization with red-flag detection and diagnostics.
-- [Miniguide](https://github.com/silviotorre/miniguide) — concise Cloud, DevOps, platform engineering, and operations notes for senior practitioners.
-- [CloudCity](https://github.com/silviotorre/cloudcity) — interoperability concept and demonstrator for smart-city and public-service scenarios.
-- [biblio2word](https://github.com/silviotorre/biblio2word) — browser-based bibliography conversion to Microsoft Word bibliography sources.
+## 04 Research and innovation
 
-## Standards & professional communities
+**Centro Nazionale Agritech · Spoke 2** · Cloud architecture for a geospatial decision support system, with a focus on interoperable spatial data pipelines and event-driven services.
 
-- **Java Community Process (JCP)** member — membership renewed in August 2026
+[**CloudCity**](https://github.com/silviotorre/cloudcity) · A public-service demonstrator exploring how independently managed systems can present a coherent service to citizens.
 
-## Elsewhere
+## 05 Engineering
 
-- [silviotorre.com](https://silviotorre.com)
-- [LinkedIn](https://www.linkedin.com/in/silviotorre/)
-- [CloudCity portfolio](https://cloudcity.link)
-- [CodersRank](https://profile.codersrank.io/user/silviotorre)
+- [Azure Code Anonymizer](https://github.com/silviotorre/azure-code-anonymizer) — browser-based redaction of sensitive values in Azure and DevOps snippets.
+- [Prompt4Work Sanitizer](https://github.com/silviotorre/simple-prompt4work-sanitizer) — configurable local checks for sensitive content in prompts.
+- [biblio2word](https://github.com/silviotorre/biblio2word) — conversion of bibliographic references into Word bibliography XML.
 
-Based in Italy / European Union.
+## 06 Education
+
+**DevOps Academy · EMM Consulting** · Programme design and technical training for engineering teams.
+
+## 07 Standards and qualifications
+
+Java Community Process member. Selected Microsoft qualifications include Azure Solutions Architect Expert, DevOps Engineer Expert, Cybersecurity Architect Expert and AI Transformation Leader.
+
+[Credential history](https://www.linkedin.com/in/silviotorre/details/certifications/)
+
+## 08 References
+
+[Silvio Torre](https://silviotorre.com) · [LinkedIn](https://www.linkedin.com/in/silviotorre/) · [CloudCity](https://cloudcity.link) · Naples, Italy
